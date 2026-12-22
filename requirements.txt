@@ -1,3 +1,2 @@
-
-streamlit
-pandas
+# Dependência principal para executar a interface local
+streamlit>=1.36,<2

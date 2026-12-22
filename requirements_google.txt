@@ -1,0 +1,3 @@
+# Dependências opcionais: publicar relatórios no Google Drive/Sheets
+google-api-python-client>=2.0,<3
+google-auth-oauthlib>=1.0,<2
