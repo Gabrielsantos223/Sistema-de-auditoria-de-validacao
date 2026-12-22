@@ -1,0 +1,9 @@
+{
+  "observacao": "LISTA PROVISORIA: substitua pelos nomes autorizados pela supervisao antes do uso operacional. Os nomes devem coincidir com o campo Desconto do sistema.",
+  "concessionarias": [
+    "BYD", "CHERY", "FIAT", "GM.", "GWM", "HONDA", "HONDA MOTOS",
+    "HYUNDAI", "JEEP", "KIA", "NISSAN", "PEUGEOT", "RENAULT",
+    "ROYAL ENFIELD", "SHINERAY", "SUZUKI", "TOYOTA", "VOLKSWAGEN", "YAMAHA"
+  ],
+  "ignorar": ["ADM", "DM", "DOCS", "DOCAS", "DOCAS-SHOP", "MERCADO X", "MERCADO X.", "ABRAMAX", "GREEN SEM", "SODIMAC_PROV"]
+}
