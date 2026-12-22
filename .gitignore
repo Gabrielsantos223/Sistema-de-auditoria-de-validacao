@@ -1,0 +1,43 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Distribuição
+build/
+dist/
+*.spec
+
+# Arquivos de ambiente
+.env
+.env.*
+!.env.example
+
+# Configurações locais
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dados e relatórios operacionais
+*.xlsx
+*.xls
+*.csv
+*.pdf
+
+# Credenciais e arquivos sensíveis
+credentials.json
+token.json
+secrets.toml
